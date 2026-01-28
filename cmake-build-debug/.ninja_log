@@ -1,0 +1,8 @@
+# ninja log v6
+46	297	1769577799481154490	CMakeFiles/Wordle.dir/color.cpp.o	31e472df96d0ef43
+5	1569	1769577799439375343	CMakeFiles/Wordle.dir/main.cpp.o	2d7bd6afbe6db250
+32	1829	1769577799474143114	CMakeFiles/Wordle.dir/state.cpp.o	a13618e852417cfe
+31	2065	1769577799465485034	CMakeFiles/Wordle.dir/game.cpp.o	857a58e727da1488
+7	621	1769577822619970212	CMakeFiles/Wordle.dir/io.cpp.o	4d0792c13c55ca4a
+6	773	1769577822619491988	CMakeFiles/Wordle.dir/game.cpp.o	857a58e727da1488
+773	953	1769577823386149486	Wordle	65e20e2baea76c3f
